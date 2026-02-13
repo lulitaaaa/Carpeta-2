@@ -1,0 +1,336 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --blanco: #f8f5f2;
+    --negro: #423D36;
+    --verde: #7ac599;
+    --rojo: #D7525D;
+}
+
+@font-face {
+  font-family: 'Pecita';
+  src: url('fonts/Pecita.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('fonts/Raleway-VF.ttf') format('woff2');
+}
+
+
+/*///////////// HEADER /////////////*/
+
+header{
+    min-height: 800px;
+    padding: 60px 70px;
+    background-image: url(img/fondobanner.jpg);
+    background-size: cover;
+}
+
+#menu{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+}
+
+#menu nav{
+    display: flex;
+    margin-right: 30px;
+    gap: 70px;
+}
+
+#logo img {
+        height: 50px;
+        margin-left: 1em;
+    }
+
+
+    #logo {
+        position: relative;
+        display: inline-block;
+        transition: 0.3s; 
+
+    }
+
+  
+
+
+    #logo:hover{
+transform: scale(1.1); 
+transition: 0.3s; 
+  }
+
+    header {
+  font-family: 'Raleway';
+}
+
+
+
+    #menu a{
+    color: var(--blanco);
+  font-size: 18px;
+}
+
+    .link {
+        position: relative;
+    }
+
+    .link::after {
+        content: "";
+        display: block;
+        position: absolute;
+        left: 50%;
+        right: 50%;
+        width: 0;
+        height: 1px;
+        background-color: var(--blanco);
+        transition: 0.3s;
+
+    }
+
+    .link:hover::after {
+        width: 100%;
+        left: 0;
+        right: 0;
+    }
+
+    /*///////////// BANNER /////////////*/
+
+    #banner img{
+        display: flex;
+        height: 300px;
+        margin: 0 auto;
+        margin-top: 160px;
+        transition: 0.3s;
+    }
+
+    #banner img:hover{
+        transform: scale(1.1);
+        transform-origin: center;
+    }
+
+    /*///////////// SECCION1 /////////////*/
+
+    #resumen{
+        font-family: 'Raleway';
+        justify-content: center;
+        height: 500px;
+        background-color: var(--rojo);
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        color: var(--blanco);
+        gap: 60px;
+        font-weight: 200;
+    }
+
+
+    #resumen article{
+        margin: 0 auto;
+        display: flex;
+        gap: 80px;
+    }
+
+    .dot {
+  font-size: 40px;
+  margin-top: 15px;
+}
+
+    #resumen article h1{
+        padding: 20px;
+        font-weight: 300;
+        transition: transform 0.3s;
+         transform-origin: center;
+    }
+
+    #resumen article h1:hover{
+        font-family: Pecita;
+    transform: scale(1.4);
+    margin-top: 8px;
+    }
+
+    #resumen p{
+        margin: 0 auto;
+        width: 370px;
+    }
+
+    /*///////////// GRID /////////////*/
+
+    #proyectos{
+        height: 1225px;
+        padding: 100px;
+        background-color: var(--blanco);
+    }
+
+#titulogrid{
+    margin: 0 auto;
+    justify-content: center;
+    display: flex;
+    font-family: 'Raleway';
+}
+
+#titulogrid h1{
+        font-weight: 300;
+        color: var(--negro);
+        margin-bottom: 50px;
+}
+
+#titulogrid span{
+    display: inline-flex;
+    font-family: 'Pecita';
+    padding-bottom: 30px;
+    font-size: 1.1em;
+}
+
+#titulogrid img{
+    height: 40px;
+}
+
+#grid{
+    display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 300px);
+  gap: 5px;
+}
+
+#article1{
+    grid-column: span 1;
+    grid-row: span 2;
+}
+
+#article2{
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+#article3{
+    grid-column: span 3;
+    grid-row: span 1;
+}
+
+
+#grid article {
+  position: relative;
+  overflow: hidden;
+}
+
+#grid article div:first-child {
+  height: 100%;
+}
+
+
+#grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s;
+  display: block;
+filter: brightness(40%);
+}
+
+#grid h2 {
+  position: absolute;
+  font-weight: 300;
+  font-family: 'Raleway';
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  z-index: 2;
+  font-size: 30px;
+}
+
+#grid h2 span{
+    font-size: 40px;
+    font-family: 'Pecita';
+    margin-left: 10px;
+}
+
+#grid h2{
+    opacity: 0;
+    transition: 0.3s;
+}
+
+#grid article:hover img{
+      filter: brightness(100%);
+      transform: scale(1.1);
+}
+
+#grid article:hover h2{
+    opacity: 1;
+}
+
+#pdf{
+    height: 300px;
+background-color: var(--verde);
+    display: flex;
+    gap: 10px;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#pdf h1{
+    font-family: 'Raleway';
+    font-weight: 300;
+}
+
+#pdf a{
+    font-family: 'Pecita';
+    padding-top: 12px;
+    font-size: 37px;
+    color: var(--blanco);
+    position: relative;
+}
+
+
+  
+   #pdf a::after {
+        content: "";
+        display: block;
+        position: absolute;
+        left: 50%;
+        right: 50%;
+        width: 0;
+        height: 1.5px;
+        background-color: var(--blanco);
+        transition: 0.3s;
+
+    }
+
+    #pdf a:hover::after {
+        width: 100%;
+        left: 0;
+        right: 0;
+    }
+
+footer{
+    display: flex;
+    padding: 0 100px;
+    justify-content: space-between;
+  align-items: center;
+    height: 200px;
+    background-color: var(--rojo);
+}
+
+footer h3{
+    font-family: 'Pecita';
+    font-size: 45px;
+    color: var(--blanco);
+}
+
+footer nav{
+    gap: 60px;
+}
+
+    footer nav a img{
+        height: 80px;
+    }
